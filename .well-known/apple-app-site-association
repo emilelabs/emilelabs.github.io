@@ -8,6 +8,11 @@
             "/": "/mathgrid/friend",
             "?": { "code": "?*" },
             "comment": "Math Grid friend invite — opens the app to the add-a-friend flow with the code filled in"
+          },
+          {
+            "/": "/mathgrid/battle",
+            "?": { "room": "?*" },
+            "comment": "Math Grid battle invite — opens the app straight into the room"
           }
         ]
       }
