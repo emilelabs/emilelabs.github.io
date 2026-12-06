@@ -7,19 +7,19 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <title>A friend is waiting to race you on Math Grid!</title>
-    <meta name="description" content="Join your friend's race on Math Grid, the 100-square math game. Free, no ads, kid-safe — for ages 5–7.">
+    <title>A friend is waiting to battle you on Math Grid!</title>
+    <meta name="description" content="Join your friend's battle on Math Grid, the 100-square math game. Free, no ads, kid-safe — for ages 5–7.">
     <!-- Social share preview (Open Graph + Twitter) -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Math Grid">
-    <meta property="og:title" content="A friend is waiting to race you on Math Grid!">
-    <meta property="og:description" content="Join your friend's race on Math Grid, the 100-square math game. Free, no ads, kid-safe — for ages 5–7.">
+    <meta property="og:title" content="A friend is waiting to battle you on Math Grid!">
+    <meta property="og:description" content="Join your friend's battle on Math Grid, the 100-square math game. Free, no ads, kid-safe — for ages 5–7.">
     <meta property="og:image" content="https://emilelabs.github.io/mathgrid/og-image.png">
     <meta property="og:image:alt" content="Math Grid — the 100-square math game">
     <meta property="og:url" content="https://emilelabs.github.io/mathgrid/battle/">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="A friend is waiting to race you on Math Grid!">
-    <meta name="twitter:description" content="Join your friend's race on Math Grid, the 100-square math game. Free, no ads, kid-safe.">
+    <meta name="twitter:title" content="A friend is waiting to battle you on Math Grid!">
+    <meta name="twitter:description" content="Join your friend's battle on Math Grid, the 100-square math game. Free, no ads, kid-safe.">
     <meta name="twitter:image" content="https://emilelabs.github.io/mathgrid/og-image.png">
     <meta name="theme-color" content="#3D6BF0">
     <style>
@@ -45,7 +45,7 @@
 <body>
     <div class="card">
         <img class="mark" src="/mathgrid/icon.svg" alt="Math Grid" width="84" height="84">
-        <h1>A friend is waiting to race you!</h1>
+        <h1>A friend is waiting to battle you!</h1>
 
         <div id="roomBlock" hidden>
             <div class="code-label">Room number</div>
@@ -58,7 +58,7 @@
 
         <div id="joinBlock" hidden>
             <div class="step-label">Step 2</div>
-            <a class="btn secondary" id="joinBtn" href="#">Join the race</a>
+            <a class="btn secondary" id="joinBtn" href="#">Join the battle</a>
         </div>
 
         <div class="note">The room stays open while your friend keeps Math Grid open. If it has closed, ask them for a new invite.</div>
@@ -66,7 +66,7 @@
         <footer>Math Grid · Emile Labs</footer>
     </div>
     <script>
-        // Show the room from ?room= and point "Join the race" at the app.
+        // Show the room from ?room= and point "Join the battle" at the app.
         // The value is used only if it is exactly six digits; anything else
         // leaves the "invite link isn't complete" message in place.
         var room = new URLSearchParams(window.location.search).get('room') || '';
