@@ -32,7 +32,7 @@
     <div class="container">
         <a href="/mathgrid/" class="back">&larr; Math Grid</a>
         <h1>Privacy Policy</h1>
-        <p class="updated">Effective date: December 6, 2026</p>
+        <p class="updated">Effective date: December 10, 2026</p>
         <p>Emile Labs ("we", "our", or "us") operates the Math Grid mobile application (the "App"). This Privacy Policy explains how we handle information when you use our App.</p>
         <p><strong>In short: almost everything stays on your device. Two optional features use the internet: <strong>Online Battle</strong> (a temporary live match) and <strong>Friends</strong> (comparing star counts with friends you have both accepted). Together they share only a player's first name, avatar emoji, colour, and game/star data. From version 1.10, Premium families can also keep progress in step across their own devices through their own iCloud account, which we cannot see. We collect no email addresses, show no ads, and use no tracking. The App also gathers a small set of <strong>anonymous usage statistics</strong> (which features are used — never names or content) to help us improve it; you can switch this off in Settings.</strong></p>
 
@@ -53,10 +53,11 @@
             <li><strong>Progress data</strong>: Scores, stars, streaks, levels, practice heatmap, tricky-facts list, and session logs</li>
             <li><strong>Battle records</strong>: Results of battles, including the room codes you have entered</li>
             <li><strong>Settings</strong>: App preferences and subscription status</li>
-            <li><strong>Math Grid card (from version 1.10)</strong>: each player's card is drawn on the device from the profile and progress above, plus an optional title the child chooses (for example &ldquo;Head of Speedy Sums&rdquo;). The title is checked like a name and is never sent to friends, battle rooms, analytics or us. It leaves the device only inside a card picture a parent chooses to send after the grown-up check, or in your own iCloud copy if iCloud sync is on.</li>
+            <li><strong>Math Grid card (from version 1.10)</strong>: each player's card is drawn on the device from the profile and progress above, plus an optional title the child chooses (for example &ldquo;Head of Speedy Sums&rdquo;). The title is checked like a name and is never sent as text to friends, battle rooms, analytics or us. It leaves the device only inside a card picture a parent chooses to send after the grown-up check, which from version 1.11 includes the picture kept for a card link (next item), or in your own iCloud copy if iCloud sync is on.</li>
+            <li><strong>Card link (from version 1.11)</strong>: when a parent sends a player's card, the App can send it as a link, so the chat shows the card itself. To make the link, the App uploads to our server on Firebase (Google): a picture of the front of the card (the player's first name, avatar, title if they have one, stars, level and rank), the first name, the player's friend code if they have one, and the App's language. <strong>Anyone who has the link can see that picture.</strong> The title is part of the picture only: it is never sent or stored as text. This happens only after the grown-up check and only when the parent chooses to send. A link and its picture are deleted after 30 days, sooner when the player sends newer cards (the three newest are kept), when the player is deleted, or when you use <strong>Progress &rarr; Reset all progress data</strong> for that player. The link is keyed to the device's anonymous Firebase sign-in ID (Section 3).</li>
             <li><strong>Reminders (optional, from version 1.6)</strong>: a parent can turn on a weekly progress note and a daily practice reminder, each with its own day and time. The App schedules these on the device itself, so they use no push token, reach no server, and send nothing anywhere. A reminder may include the child's first name, which never leaves the device. Turning them off in Settings removes them.</li>
         </ul>
-        <p>This on-device data is <strong>not transmitted to our servers</strong> — we have no servers that store it. The only exceptions are the data exchanged during an Online Battle (Section 3) and the small record shared by the Friends feature (Section 4).</p>
+        <p>This on-device data is <strong>not transmitted to our servers</strong> — we have no servers that store it. The only exceptions are the data exchanged during an Online Battle (Section 3), the small record shared by the Friends feature (Section 4), and a card link a parent chooses to send (above).</p>
         <p><strong>iCloud sync (optional, Premium, from version 1.10)</strong>: with a Premium or Family subscription, a parent can keep progress in step across the family's devices. A copy of the profile and progress data above is then stored in your own iCloud account by Apple (see Section 5). It never reaches us. Each device still keeps its own full copy, and nothing is deleted from a device if syncing is turned off or the subscription ends.</p>
 
         <h2>3. Online Battle (Multiplayer)</h2>
@@ -86,7 +87,7 @@
         <ul>
             <li><strong>Apple (iCloud), optional, Premium, from version 1.10</strong>: if &ldquo;Keep progress in step with iCloud&rdquo; is on in Settings, a copy of the profile and progress data described in Section 2 is stored in <strong>your own iCloud account</strong> (Apple's iCloud key-value storage) so it appears on your other devices signed in to the same Apple Account. We cannot access it and it is not sent to us. It is covered by Apple's privacy policy and your iCloud settings. Turning the setting off stops the syncing; the copy can be removed from iCloud in the device's Settings &rarr; [your name] &rarr; iCloud &rarr; Manage Account Storage.</li>
             <li><strong>Apple (StoreKit)</strong>: When you make a purchase, Apple processes the transaction. We do not receive or store your payment information. Purchases are protected by a parental gate within the App.</li>
-            <li><strong>Firebase (Google)</strong>: Used only for the optional Online Battle and Friends features, to exchange a first name, avatar emoji, colour, and game/star data as described in Sections 3 and 4.</li>
+            <li><strong>Firebase (Google)</strong>: Used only for the optional Online Battle and Friends features, to exchange a first name, avatar emoji, colour, and game/star data as described in Sections 3 and 4, and, from version 1.11, to keep the picture and first name behind a card link a parent sends, as described in Section 2.</li>
             <li><strong>PostHog (anonymous usage statistics)</strong>: From version 1.4, the App sends a small, fixed set of <strong>anonymous</strong> usage events (for example "a grid was completed" or "the paywall was shown") to PostHog, a US-hosted analytics processor, so we can understand which features help children practise and improve the App. These events contain <strong>no names, no free text, and no personal information</strong> — only feature identifiers and numbers (such as grid size, duration, and star count). They are keyed to a <strong>random app-scoped identifier</strong> generated on the device (not your Apple ID, not an advertising identifier, and not linked to your identity); person profiles and session recording are disabled, and the client IP address is discarded at ingestion. You can turn usage statistics <strong>off at any time</strong> in Settings &rarr; "Share Anonymous Usage Data".</li>
         </ul>
         <p>We use <strong>no other third-party services</strong> — no advertising networks and no tracking of any kind.</p>
@@ -121,8 +122,9 @@
             <li>Profile, progress, and battle-record data is stored <strong>locally on your device</strong> in local JSON files using standard iOS storage mechanisms.</li>
             <li>Online Battle data is transmitted via Firebase using encrypted connections (TLS/SSL) and is held only for the duration of a match.</li>
             <li>Friends data (first name, avatar, colour, star counts) is transmitted via Firebase using encrypted connections (TLS/SSL), readable only by mutually-accepted friends, deletable from inside the App, and pruned automatically after a period of inactivity.</li>
+            <li>A card link's picture, first name and friend code (from version 1.11) are sent to Firebase over encrypted connections (TLS/SSL) only after the grown-up check, and are deleted after 30 days. Anyone who has the link can see the picture.</li>
             <li>Anonymous usage events are transmitted to PostHog (US) over encrypted connections (TLS/SSL); they contain no personal information.</li>
-            <li>We do not operate our own external servers or databases of user personal information.</li>
+            <li>Apart from the Firebase services described in this policy, we do not operate our own external servers or databases of user personal information.</li>
         </ul>
 
         <h2>9. Data Retention and Deletion</h2>
@@ -130,6 +132,7 @@
             <li><strong>Local data</strong>: Deleting a profile within the App removes that profile's data. To delete all local data, simply uninstall the App.</li>
             <li><strong>Online Battle data</strong>: Match session data is temporary and is automatically deleted once the match concludes.</li>
             <li><strong>Friends data</strong>: You can erase your entire Friends record from inside the App at any time via <strong>Progress &rarr; Reset all progress data</strong> (behind the parent gate). Inactive records are also pruned automatically.</li>
+            <li><strong>Card links (from version 1.11)</strong>: a link and its picture are deleted automatically after 30 days. They are deleted sooner when the player sends newer cards (only the three newest are kept), when the player's profile is deleted, or when you use <strong>Progress &rarr; Reset all progress data</strong> for that player.</li>
             <li><strong>Usage statistics</strong>: Anonymous events cannot be traced back to a person. Turning off <strong>Share Anonymous Usage Data</strong> in Settings stops collection immediately; deleting the App resets the random identifier.</li>
         </ul>
 
@@ -145,7 +148,7 @@
         <table>
             <tr><th>Service</th><th>Provider</th><th>Purpose</th></tr>
             <tr><td>App Store / StoreKit</td><td>Apple</td><td>Subscription purchases</td></tr>
-            <tr><td>Firebase Realtime Database</td><td>Google</td><td>Online Battle multiplayer &amp; Friends (app) &amp; Idea Board (website) — see Sections 3, 4 and 12</td></tr>
+            <tr><td>Firebase (Realtime Database, Cloud Functions, Hosting)</td><td>Google</td><td>Online Battle multiplayer, Friends &amp; card links (app) &amp; Idea Board (website) — see Sections 2, 3, 4 and 12</td></tr>
             <tr><td>PostHog</td><td>PostHog Inc.</td><td>Anonymous usage statistics (app, optional) — see Section 5</td></tr>
         </table>
 
