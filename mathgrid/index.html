@@ -246,6 +246,20 @@
 
     /* ── Features ── */
     .features { background: #FAF6EE; }
+    .faq-section { background: #FFFFFF; }
+    .faq-list { max-width: 760px; margin: 0 auto; display: grid; gap: 12px; }
+    .faq-cat { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #3D6BF0; margin: 18px 0 2px 6px; }
+    .faq-cat:first-child { margin-top: 0; }
+    .faq-item { background: #FAF6EE; border-radius: 18px; padding: 0 20px; }
+    .faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 16px 0; font-weight: 700; color: #1E1A37; font-size: 1.02rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-icon { font-size: 1.35rem; flex: none; width: 1.8rem; text-align: center; }
+    .faq-q { flex: 1; }
+    .faq-mark { flex: none; font-size: 1.4rem; font-weight: 600; color: #3D6BF0; transition: transform 0.2s ease; }
+    .faq-item[open] .faq-mark { transform: rotate(45deg); }
+    .faq-item p { color: #555170; font-size: 0.95rem; line-height: 1.65; padding: 0 0 18px 2.55rem; }
+    .faq-item a { color: #3D6BF0; }
+    @media (prefers-reduced-motion: reduce) { .faq-mark { transition: none; } }
 
     .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 
@@ -468,6 +482,126 @@
       .nav-toggle { display: block; }
     }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Math Grid?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Math Grid is the Japanese 100-square method (hyakumasu keisan) for iPad and iPhone. An operation sits in the corner, numbers run across the top and down the side, and your child fills each square. Two calm minutes a day is enough."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What age is it for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is made for children aged 5 to 7, starting with small 3×3 grids. Older children and grown-ups enjoy the full 10×10 for speed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is free, and what does Premium add?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All four operations, Auto difficulty, battles, friends and the Math Grid card are free on the 3×3 and 4×4 grids, with up to 3 players. Premium adds the 5×5 grid and the full 10×10 100-square, harder levels, more avatars, and iCloud sync with backup. Family is Premium for up to 6 players, with Family Sharing. Prices are shown in the App Store in your local currency."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do stars and levels work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Finishing a grid earns 1 star, beating the target time earns 2, and a really fast grid earns 3. On Auto, two strong rounds in a row step the level up, and a tricky day eases it back down, never as a punishment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is this week's challenge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each week one kind of grid is featured and gives double or triple stars: a gentle nudge to practise every kind of grid, not only the easy ones. There is no countdown."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are badges?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There are 16 badges to earn, for things like a first star, a week of practice or mastering an operation. They live in My Record and on the player's card."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do friends work, and is it safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Friends are optional. A friend is added with a 6-character code or from a card link, and a friendship forms only when both sides accept. Friends see each other's first name, avatar and stars, and a green dot shows who is playing. There is no chat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does a battle work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open a room, and a friend joins by scanning its QR code, tapping an invite link or typing its 6-digit number. You both play the identical grid at the same time. Only a first name and avatar are shared, and battles never change levels or best times."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Math Grid card?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each player has a card with their name, level and badges, a background they choose (14, plus a seasonal one) and a title of their own. A grown-up can send it as one link, and a friend who opens it can ask to be friends."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I share my child's result?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. After a new best time or a new badge, a share button appears on the result. Sending always asks for a grown-up first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it send notifications?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if a grown-up switches them on in Settings: a daily practice reminder, a weekly progress digest for parents, and notifications from friends."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What data does Math Grid collect?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Progress stays on the device. There are no accounts, no ads and no third-party tracking. The optional online features share only a first name, avatar and star counts, and a card sent as a link keeps a picture of that card for 30 days. The privacy policy has the details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can progress move to another device?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With Premium, iCloud sync keeps progress in step across your devices, and Backup & Restore saves a file you keep."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which devices and languages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iPad and iPhone with iOS 17 or later, in English, Japanese, Chinese (Simplified), Korean, Spanish, Portuguese (Brazil), French and German."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
@@ -485,6 +619,7 @@
         <li><a href="#how-it-works">How It Works</a></li>
         <li><a href="#benefits">For Parents</a></li>
         <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
       </ul>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
@@ -605,6 +740,16 @@
             <span class="feature-icon">&#128293;</span>
             <h3>Practice Calendar &amp; Smart Practice</h3>
             <p>A colourful calendar shows practice day by day, while facts a child keeps missing quietly come back until they feel easy.</p>
+          </div>
+          <div class="feature-card fade-in">
+            <span class="feature-icon">&#127941;</span>
+            <h3>16 Badges to Collect</h3>
+            <p>A first star, a week of practice, an operation mastered: each one earns a badge that lives in My Record and on the player's card.</p>
+          </div>
+          <div class="feature-card fade-in">
+            <span class="feature-icon">&#128228;</span>
+            <h3>Share a Proud Moment</h3>
+            <p>After a new best time or a new badge, a grown-up can send the result to family. Sending always asks for a grown-up first.</p>
           </div>
           <div class="feature-card fade-in">
             <span class="feature-icon">&#127881;</span>
@@ -749,6 +894,81 @@
           </div>
         </div>
         <p style="text-align:center; color:#6e6a85; font-size:0.82rem; margin-top:20px;">Prices are shown in the App Store in your local currency. Premium and Family start with a free week for eligible new subscribers.</p>
+      </div>
+    </section>
+
+    <!-- FAQ: every feature gets a question here and in the app's Help & FAQ -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Good to Know</span>
+          <h2>Questions &amp; Answers</h2>
+          <p>How Math Grid works, in plain words, in the order a family meets it. Tap a question to open it.</p>
+        </div>
+        <div class="faq-list">
+          <h3 class="faq-cat fade-in">Getting started</h3>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">🧮</span><span class="faq-q">What is Math Grid?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>Math Grid is the Japanese 100-square method (hyakumasu keisan) for iPad and iPhone. An operation sits in the corner, numbers run across the top and down the side, and your child fills each square. Two calm minutes a day is enough.</p>
+          </details>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">🧒</span><span class="faq-q">What age is it for?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>It is made for children aged 5 to 7, starting with small 3×3 grids. Older children and grown-ups enjoy the full 10×10 for speed.</p>
+          </details>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">🌍</span><span class="faq-q">Which devices and languages?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>iPad and iPhone with iOS 17 or later, in English, Japanese, Chinese (Simplified), Korean, Spanish, Portuguese (Brazil), French and German.</p>
+          </details>
+          <h3 class="faq-cat fade-in">Stars, levels and practice</h3>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">⭐</span><span class="faq-q">How do stars and levels work?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>Finishing a grid earns 1 star, beating the target time earns 2, and a really fast grid earns 3. On Auto, two strong rounds in a row step the level up, and a tricky day eases it back down, never as a punishment.</p>
+          </details>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">🔎</span><span class="faq-q">What is this week's challenge?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>Each week one kind of grid is featured and gives double or triple stars: a gentle nudge to practise every kind of grid, not only the easy ones. There is no countdown.</p>
+          </details>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">🏅</span><span class="faq-q">What are badges?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>There are 16 badges to earn, for things like a first star, a week of practice or mastering an operation. They live in My Record and on the player's card.</p>
+          </details>
+          <h3 class="faq-cat fade-in">Friends and battles</h3>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">👫</span><span class="faq-q">How do friends work, and is it safe?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>Friends are optional. A friend is added with a 6-character code or from a card link, and a friendship forms only when both sides accept. Friends see each other's first name, avatar and stars, and a green dot shows who is playing. There is no chat.</p>
+          </details>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">⚔️</span><span class="faq-q">How does a battle work?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>Open a room, and a friend joins by scanning its QR code, tapping an invite link or typing its 6-digit number. You both play the identical grid at the same time. Only a first name and avatar are shared, and battles never change levels or best times.</p>
+          </details>
+          <h3 class="faq-cat fade-in">The card and sharing</h3>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">🪪</span><span class="faq-q">What is the Math Grid card?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>Each player has a card with their name, level and badges, a background they choose (14, plus a seasonal one) and a title of their own. A grown-up can send it as one link, and a friend who opens it can ask to be friends.</p>
+          </details>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">📤</span><span class="faq-q">Can I share my child's result?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>Yes. After a new best time or a new badge, a share button appears on the result. Sending always asks for a grown-up first.</p>
+          </details>
+          <h3 class="faq-cat fade-in">For grown-ups</h3>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">🔔</span><span class="faq-q">Does it send notifications?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>Only if a grown-up switches them on in Settings: a daily practice reminder, a weekly progress digest for parents, and notifications from friends.</p>
+          </details>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">🎁</span><span class="faq-q">What is free, and what does Premium add?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>All four operations, Auto difficulty, battles, friends and the Math Grid card are free on the 3×3 and 4×4 grids, with up to 3 players. Premium adds the 5×5 grid and the full 10×10 100-square, harder levels, more avatars, and iCloud sync with backup. Family is Premium for up to 6 players, with Family Sharing. Prices are shown in the App Store in your local currency.</p>
+          </details>
+          <h3 class="faq-cat fade-in">Your data</h3>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">🔒</span><span class="faq-q">What data does Math Grid collect?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>Progress stays on the device. There are no accounts, no ads and no third-party tracking. The optional online features share only a first name, avatar and star counts, and a card sent as a link keeps a picture of that card for 30 days. The <a href="privacy/">privacy policy</a> has the details.</p>
+          </details>
+          <details class="faq-item fade-in">
+            <summary><span class="faq-icon">☁️</span><span class="faq-q">Can progress move to another device?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
+            <p>With Premium, iCloud sync keeps progress in step across your devices, and Backup &amp; Restore saves a file you keep.</p>
+          </details>
+        </div>
       </div>
     </section>
 
